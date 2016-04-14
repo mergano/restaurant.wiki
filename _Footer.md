@@ -1,1 +1,1 @@
-Developed by Mergano Team.
+Developed by Mergano Team. Released 2016
