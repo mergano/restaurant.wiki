@@ -53,8 +53,6 @@ They include improved deployment frequency, which can lead to faster time to mar
 
 ### Project Sprint Backlog
 
-<div style="margin-left: auto; margin-right: auto; display: block; width: px; height: px;"><iframe src="https://docs.google.com/spreadsheets/d/15lMuhixemzM2bKH-gR50U3goeTouriw8KetFaHq6e8I/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false" width="860" height="580"></iframe></div>
-
 [Visit Sprint Backlog page](https://docs.google.com/spreadsheets/d/15lMuhixemzM2bKH-gR50U3goeTouriw8KetFaHq6e8I/pubhtml?gid=0&single=true)
 
 
