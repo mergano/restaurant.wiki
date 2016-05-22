@@ -1,4 +1,4 @@
-![](http://s30.postimg.org/i94f0dvf5/order_cover.jpg)
+![](http://s33.postimg.org/pswbpxkgf/kiyoshi_poster_small.png)
 
 ## Kiyoshi solution for restaurant queuing management on modern Java platform.
 
