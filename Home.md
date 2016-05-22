@@ -57,7 +57,7 @@ They include improved deployment frequency, which can lead to faster time to mar
 
 ### Kiyoshi Database ER Diagram
 
-![](https://www.img.in.th/images/badf656ae5dea1cc82fa7846af432a3f.png)
+![ERD](http://image.free.in.th/v/2013/iq/160522113647.png)
 
 ### About Team
 
