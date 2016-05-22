@@ -55,6 +55,9 @@ They include improved deployment frequency, which can lead to faster time to mar
 
 [Visit Sprint Backlog page](https://docs.google.com/spreadsheets/d/15lMuhixemzM2bKH-gR50U3goeTouriw8KetFaHq6e8I/pubhtml?gid=0&single=true)
 
+### Kiyoshi Database ER Diagram
+
+![](https://www.img.in.th/images/badf656ae5dea1cc82fa7846af432a3f.png)
 
 ### About Team
 
